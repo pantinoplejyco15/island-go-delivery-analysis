@@ -1,0 +1,5 @@
+carrier_id,carrier_name,service_level,base_fee_php
+CR01,SwiftRoute Express,Standard,120
+CR02,IslandLink Couriers,Standard,105
+CR03,QuickParcel PH,Economy,85
+CR04,MetroDash,Same/Next Day,95
