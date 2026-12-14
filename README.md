@@ -163,3 +163,7 @@ island-go-logistics-sql/
 ```
 
 **How to reproduce:** run the scripts in `sql/` in number order in MySQL 8.0. Script `00` explains the two ways to load the CSV files. Either way the analysis uses the same 10,465 imported rows (10,356 after duplicates).
+
+---
+
+*Author: Jyco Pantinople*
