@@ -1,0 +1,13 @@
+region_id,city,province_region,island_group,standard_delivery_days
+R01,Manila,NCR,Luzon,2
+R02,Quezon City,NCR,Luzon,2
+R03,Makati,NCR,Luzon,2
+R04,Baguio,Cordillera,Luzon,3
+R05,Angeles,Central Luzon,Luzon,3
+R06,Cebu City,Central Visayas,Visayas,4
+R07,Iloilo City,Western Visayas,Visayas,4
+R08,Bacolod,Western Visayas,Visayas,4
+R09,Tacloban,Eastern Visayas,Visayas,5
+R10,Davao City,Davao Region,Mindanao,5
+R11,Cagayan de Oro,Northern Mindanao,Mindanao,5
+R12,Zamboanga City,Zamboanga Peninsula,Mindanao,6
